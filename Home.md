@@ -1,4 +1,4 @@
-###TOC
+### TOC
 1. [What is Cor++?](#what-is-cor)
 2. [What can Cor++ be used for?](#what-can-cor-be-used-for)
 3. [How is Cor++ designed?](#how-is-cor-designed)
