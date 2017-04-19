@@ -1,12 +1,13 @@
 ### TOC
 1. [What is Cor++?](#what-is-cor)
 2. [What can Cor++ be used for?](#what-can-cor-be-used-for)
-3. [How is Cor++ designed?](#how-is-cor-designed)
-4. [Which modules are included?](#which-modules-are-included)
-5. [What modules are currently developed?](#what-modules-are-currently-developed)
-6. [How can I use the module X?](#how-can-i-use-the-module-x)
-7. [How can I contribute?](#how-can-i-contribute)
-8. [How can I report feature requests, bugs or problems?](#how-can-i-report-feature-requests-bugs-or-problems)
+3. [How is Cor++ designed and developed?](#how-is-cor-designed-and-developed)
+4. [What does the version numbers stand for?](#what-does-the-version-numbers-stand-for)
+5. [Which modules are included?](#which-modules-are-included)
+6. [What modules are currently developed?](#what-modules-are-currently-developed)
+7. [How can I use the module X?](#how-can-i-use-the-module-x)
+8. [How can I contribute?](#how-can-i-contribute)
+9. [How can I report feature requests, bugs or problems?](#how-can-i-report-feature-requests-bugs-or-problems)
 
 ***
 
@@ -18,8 +19,12 @@ Cor++ can be used for many different purposes and easily expanded. Currently fol
 * [**Dynstack**](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/Dynstack): Replace the internal particle storage and grants access to all particles generated during the simulation. For example this can be used to remove particle not seen by the experiment at an early production stage.
 * [**RemoteControl**](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/Remotecontrol): Implements a network layer into corsika. This can be used to control the simulation or send/receive data during the simulation.
 
-## How is Cor++ designed?
+## How is Cor++ designed and developed?
 Cor++ is designed in multiple functional independent modules each with its own directory. Shared code is located in the lib folder that includes a collection of different functions and classes.
+The development mainly take place in branches that get merged into the main branch. Depending on the type of change the version number get changed according to the [description below](#what-does-the-version-numbers-stand-for). For each major feature a tarball will be created and uploaded [here]().
+
+## What does the version numbers stand for?
+The version number stands for the reproducibility of a old simulation with the exact same settings. TODO
 
 ## Which modules are included?
 See [What can Cor++ be used for?](#what-can-cor-be-used-for) for a list of currently included modules and [What modules are currently developed?](#what-modules-are-currently-developed) for a list of modules with are currently in development stage.
