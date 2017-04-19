@@ -12,7 +12,7 @@
 ***
 
 ## What is Cor++?
-Cor++ or Cor-PlusPlus is a collection of multiple modules, written in C++, for the cosmic air shower simulation framework [CORSIKA](https://www.ikp.kit.edu/corsika/). The focus for this project lies on increasing the performance and easier customization of the simulation. The number of modules is steadily increasing.
+Cor++ or Cor-PlusPlus is a collection of multiple modules, written in C++ 11, for the cosmic air shower simulation framework [CORSIKA](https://www.ikp.kit.edu/corsika/). The focus for this project lies on increasing the performance and easier customization of the simulation. The number of modules is steadily increasing.
 
 ## What can Cor++ be used for?
 Cor++ can be used for many different purposes and easily expanded. Currently following modules are implemented:
