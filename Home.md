@@ -27,9 +27,9 @@ See [What can Cor++ be used for?](#what-can-cor-be-used-for) for a list of curre
 ## What modules are currently developed?
 Most of the time multiple modules are in development to add new features or expand the functionality of existing ones.
 Currently this modules are in an early development stage:
-* DynRNG: Multiple fast Random-Number-Generators with different characteristics for quality and speed
-* DynIO: More controllable file IO layer that allows buffered access for better removal of shower 
-* CerRay: GPU or high parallel implementation of cherenkov light generation.
+* **DynRNG**: Multiple fast Random-Number-Generators with different characteristics for quality and speed
+* **DynIO**: More controllable file IO layer that allows buffered access for better removal of shower 
+* **CerRay**: GPU or high parallel implementation of cherenkov light generation.
 
 ## How can I use the module X?
 [CORSIKA](https://www.ikp.kit.edu/corsika/) includes all currently stable modules. Simply select the module in the coconut compile script and read the appropriated section in this wiki for further documentation for different modules.
