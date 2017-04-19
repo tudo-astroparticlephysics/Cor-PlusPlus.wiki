@@ -36,6 +36,7 @@ Currently this modules are in an early development stage:
 
 ## How can I contribute?
 The offical way:
+
 0. Create a GitHub account
 1. Fork this project
 2. Add your documented changes to the forked project
