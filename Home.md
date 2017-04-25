@@ -38,6 +38,7 @@ Currently this modules are in an early development stage:
 * **CerRay**: GPU or high parallel implementation of cherenkov light generation.
 
 ## How can I use the module X?
+[[/images/coconut_highlight.png|Screenshot of the coconut selection]]
 [CORSIKA](https://www.ikp.kit.edu/corsika/) includes all currently stable modules. Simply select the module in the coconut compile script and read the appropriated section in this wiki for further documentation for different modules.
 
 ## How can I contribute?
