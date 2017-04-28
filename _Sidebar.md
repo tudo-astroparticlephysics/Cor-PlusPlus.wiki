@@ -1,7 +1,7 @@
 # Menu
 * [Home](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/Home)
 * [Dynamic Stack Module](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/Dynstack)
-    * [Stack Modules](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/stack)
+    * [Stack Modules](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/Stack)
     * [Examples]()
         * [Custom output example]()
         * [Cherenkov Telescope]()
