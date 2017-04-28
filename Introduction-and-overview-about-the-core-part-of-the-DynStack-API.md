@@ -18,10 +18,14 @@ The modifier classes are used to extend the the base functionality delivered by 
 | [out_callback](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/out_callback) | Calls the the function after an element is requested from the storage and passes the element one layer up. |
 | [out_modify](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/out_modify) | Forwards the read request to the layer below and modifies the element before it will be passed a layer up. This should not introduce a copy of the element.|
 |[overflow_to_disk](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/overflow_to_disk) | When one underlying layer returns a value not equal to zero this module will save the object to a second storage with a size defined by the given integer. If this storage is full its written to the hard disk and received when the storage is empty again. Read operations are forwarded to the underlying layer until it is empty. (**this feature is currently incomplete**) | 
-|[sorted](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/sorted) |  |
-|[timer](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/timer) |  |
+|[sorted](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/sorted) | Sorts all written objects into N equal copys of the underlying stack depending on the return value of a given function. The read order works with ascending bin number. |
+|[timer](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/timer) | Measures and accumulated the time of every function call executed by the layers below. This class directly forwards the data and is commonly used for analysis of complex functions. |
 
 ## Advanced Modifier
+This classes allow the combination of multiple independent stacks to a bigger more complex stack. Different aproaches to control the dataflow to the different stacks are implemented.
 
 | Name | Description |
 |:---------:|:--------------|
+| [copy](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/copy) | |
+| [debug](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/debug) | |
+| [dynamic_sorted](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/dynamic_sorted) | |
