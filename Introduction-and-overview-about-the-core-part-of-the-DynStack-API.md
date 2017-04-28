@@ -10,7 +10,7 @@ The core part of the stack is made up from one or multiple storage container. Th
 ## Modifier
 The modifier classes are used to extend the the base functionality delivered by a **single** storage container or another stack. Each one implements only basic functionality that can be combined to create more complex functions. 
 
-| Name | template input | constructor input |Description | 
+| Name | template | ctor. |Description | 
 |:---------:|:-----|:----|:--------------|
 | [filter](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/filter) | ```cpp int (const object* const)``` |  | Filter objects depending on the return value of the function. If 0 is returned the element will be passed down another level, otherwise it will be removed and [CORSIKA](https://www.ikp.kit.edu/corsika/) receives the return value |
 | [in_callback](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/in_callback) | ```cpp void(const object* const)``` |  | Calls the function before element is passed down to the next level|
