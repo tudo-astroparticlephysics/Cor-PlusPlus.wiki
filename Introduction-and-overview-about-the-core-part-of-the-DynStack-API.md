@@ -19,7 +19,7 @@ The modifier classes are used to extend the the base functionality delivered by 
 | [out_modify](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/out_modify) | <pre lang="cpp"> void(object*)</pre> |  | Forwards the read request to the layer below and modifies the element before it will be passed a layer up. This should not introduce a copy of the element.|
 |[overflow_to_disk](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/overflow_to_disk) | <pre lang="cpp"> unsigned int</pre> |  | When one underlying layer returns a value not equal to zero this module will save the object to a second storage with a size defined by the given integer. If this storage is full its written to the hard disk and received when the storage is empty again. Read operations are forwarded to the underlying layer until it is empty. (**this feature is currently incomplete**) | 
 |[sorted](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/sorted) | <pre lang="cpp"> unsigned int, unsigned int(const object* const)</pre> | - |  |
-|[timer](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/timer) | <pre lang="cpp"> void(...)</pre> | - |  |
+|[timer](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/timer) | <pre lang="cpp"> void(std::array<std::chrono::high_resolution_clock::duration, 7>, std::array<unsigned int, 6>)</pre> | - |  |
 
 ## Advanced Modifier
 
