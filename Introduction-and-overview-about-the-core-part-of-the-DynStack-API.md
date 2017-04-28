@@ -12,7 +12,7 @@ The modifier classes are used to extend the the base functionality delivered by 
 
 | Name | template | ctor. |Description | 
 |:---------:|:-----|:----|:--------------|
-| [filter](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/filter) | ```cpp int (const object* const)``` |  | Filter objects depending on the return value of the function. If 0 is returned the element will be passed down another level, otherwise it will be removed and [CORSIKA](https://www.ikp.kit.edu/corsika/) receives the return value |
+| [filter](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/filter) | ```python int (const object* const)``` |  | Filter objects depending on the return value of the function. If 0 is returned the element will be passed down another level, otherwise it will be removed and [CORSIKA](https://www.ikp.kit.edu/corsika/) receives the return value |
 | [in_callback](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/in_callback) | ```cpp void(const object* const)``` |  | Calls the function before element is passed down to the next level|
 | [in_modify](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/in_modiy) | ```cpp object(const object* const)``` |  | Calls the function and passes the returned value to the next level. This function can be used to store additional data for every particle.|
 | [out_callback](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/out_callback) | ```cpp void(const object* const)``` |  | Calls the the function after an element is requested from the storage and passes the element one layer up. |
