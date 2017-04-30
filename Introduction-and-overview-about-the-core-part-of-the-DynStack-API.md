@@ -1,5 +1,5 @@
 # Architecture
-The DynStack API is designed as [decorator design pattern](https://en.wikipedia.org/wiki/Decorator_pattern) where the user need to modify only a single function defined in [user_code/dynstack_setup.h](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/blob/master/user_code/dynstack_setup.h#L37-L45).
+The DynStack API is designed as [decorator design pattern](https://en.wikipedia.org/wiki/Decorator_pattern) where the user need to modify only a single function defined in [user_code/dynstack_setup.h](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/blob/master/user_code/dynstack_setup.h#L37-L45). Additional functions are available to control clean up and reset calls.
 
 ## Storage Container
 The core part of the stack is made up from one or multiple storage container. Those classes handle the actual storage required by the stack and implement all basic functionality.
