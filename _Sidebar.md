@@ -7,4 +7,5 @@
         * [Cherenkov Telescope]()
         * [Special particle]()
 * [Remote Control Module](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/Remotecontrol)
-    * [Live information]()
+    * [Examples](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/Remotecontrol-examples)
+        * [Live information]()
