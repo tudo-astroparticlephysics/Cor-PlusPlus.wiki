@@ -1,3 +1,6 @@
+# Architecture
+The DynStack API is designed as [decorator design pattern](https://en.wikipedia.org/wiki/Decorator_pattern) where the user need to modify only a single function defined in [user_code/dynstack_setup.h](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/blob/master/user_code/dynstack_setup.h#L37).
+
 ## Storage Container
 The core part of the stack is made up from one or multiple storage container. Those classes handle the actual storage required by the stack and implement all basic functionality.
 
@@ -22,10 +25,10 @@ The modifier classes are used to extend the the base functionality delivered by 
 |[timer](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/timer) | Measures and accumulated the time of every function call executed by the layers below. This class directly forwards the data and is commonly used for analysis of complex functions. |
 
 ## Advanced Modifier
-This classes allow the combination of multiple independent stacks to a bigger more complex stack. Different aproaches to control the dataflow to the different stacks are implemented.
+This classes allow the combination of multiple independent stacks (different types possible) to a bigger more complex stack. Different aproaches to control the dataflow to the different stacks are implemented.
 
 | Name | Description |
 |:---------:|:--------------|
-| [copy](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/copy) | |
-| [debug](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/debug) | |
-| [dynamic_sorted](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/dynamic_sorted) | |
+| [copy](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/copy) | Copies all data written to the first stack into a second independend stack. All read requests are only forwarded to the first stack, it is **not** possible to read data from the second stack. |
+| [debug](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/debug) | The debug stack allows debugging of currently not fully functional addition to the features of the stack classes. It has no direct use in normal usecases. |
+| [dynamic_sorted](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/dynamic_sorted) | This stack functions simmilar to the normal sorted_stack, but allowes to use N independet stacks of different types instead of a single type.|
