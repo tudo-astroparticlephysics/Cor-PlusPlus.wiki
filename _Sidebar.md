@@ -6,6 +6,6 @@
         * [Custom output example]()
         * [Cherenkov Telescope]()
         * [Special particle]()
-* [Remote Control Module](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/Remotecontrol)
+* [Remote Control](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/Remotecontrol)
     * [Examples](https://github.com/tudo-astroparticlephysics/Cor-PlusPlus/wiki/Remotecontrol-examples)
         * [Live information]()
