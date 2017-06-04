@@ -1,3 +1,4 @@
+[[/images/GitHub_CORR_Logo.png|Cor++]]
 ### TOC
 0. [Table of content](#toc)
 1. [What is Cor++?](#what-is-cor)
