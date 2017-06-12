@@ -26,7 +26,7 @@ Cor++ is designed in multiple functional independent modules each with its own d
 The development mainly take place in branches that get merged into the main branch. Depending on the type of change the version number get changed according to the [description below](#what-does-the-version-numbers-stand-for). For each major feature a tarball will be created and uploaded [here]().
 
 ## What does the version numbers stand for?
-The version number stands for the reproducibility of a old simulation with the exact same settings. TODO
+The version number scheme follows the [semantic versioning](the http://semver.org/) guidelines. This means the version number is distributed between three numbers of type X.Y.Z. 
 
 ## Which modules are included?
 See [What can Cor++ be used for?](#what-can-cor-be-used-for) for a list of currently included modules and [What modules are currently developed?](#what-modules-are-currently-developed) for a list of modules with are currently in development stage.
